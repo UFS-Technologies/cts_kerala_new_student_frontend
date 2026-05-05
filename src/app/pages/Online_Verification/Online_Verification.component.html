@@ -77,26 +77,32 @@
                     <h4 class="text-center mb-4">Student Details Found</h4>
                     <div class="table-responsive">
                         <table class="table table-bordered">
-                            <tbody>
-                                <tr *ngFor="let student of Student_Data">
-                                    <th>Student Name</th>
-                                    <td>{{student.Student_Name}}</td>
+                            <thead>
+                                <tr style="background-color: #f9f9f9;">
+                                    <th>Field</th>
+                                    <th>Details</th>
                                 </tr>
-                                <tr *ngFor="let student of Student_Data">
-                                    <th>Registration Number</th>
-                                    <td>{{student.Registration_No}}</td>
+                            </thead>
+                            <tbody *ngFor="let student of Student_Data">
+                                <tr>
+                                    <td>Student Name</td>
+                                    <td>{{ student["Old_Student_Registration_Student_Name"]}}</td>
                                 </tr>
-                                <tr *ngFor="let student of Student_Data">
-                                    <th>Course</th>
-                                    <td>{{student.Course_Name}}</td>
+                                <tr>
+                                    <td>Registration No</td>
+                                    <td>{{ student["Old_Student_Registration_No"]}}</td>
                                 </tr>
-                                <tr *ngFor="let student of Student_Data">
-                                    <th>Duration</th>
-                                    <td>{{student.Duration_Name}}</td>
+                                <tr>
+                                    <td>Program</td>
+                                    <td>{{ student["Program"]}}</td>
                                 </tr>
-                                <tr *ngFor="let student of Student_Data">
-                                    <th>Grade/Status</th>
-                                    <td>Verified</td>
+                                <tr>
+                                    <td>Session</td>
+                                    <td>{{ student["Section"]}}</td>
+                                </tr>
+                                <tr>
+                                    <td>Result</td>
+                                    <td>{{ student["Result"]}}</td>
                                 </tr>
                             </tbody>
                         </table>
